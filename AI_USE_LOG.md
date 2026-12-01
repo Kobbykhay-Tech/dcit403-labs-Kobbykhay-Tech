@@ -6,3 +6,4 @@ Copy the rows for each lab into that lab's report.
 | Date | Lab | Tool | What I asked | What I used | What I changed or checked |
 |---|---|---|---|---|---|
 | | | | | | |
+| 1 Dec | Lab 1 | Claude | Step-by-step guidance; drafts of notes, PEAS, facts, bot and test script | Code and document drafts | Ran every step myself; found the Test 2 failure; tested two fixes and kept the one that worked |
