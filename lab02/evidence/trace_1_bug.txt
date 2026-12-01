@@ -1,0 +1,20 @@
+Question: I have GHS 1,200. I want 4 bags of rice at GHS 185 each and 3 gallons of oil at GHS 95 each. How much will I have left?
+Model: groq/openai/gpt-oss-120b
+
+=== Step 1 ===
+Thought: I need to calculate total cost and subtract from GHS 1,200.
+Action: calculator
+Action Input: 1200 - (4*185 + 3*95)
+Observation: 175
+=== Step 2 ===
+Thought: I have the remaining amount after purchases.
+Action: finish
+Action Output: ****??**?**... 
+
+The output format is incorrect? Need to produce exactly three lines: Thought, Action, Action Input. For finish, Action Input should be final answer. So:
+
+Thought: I have the remaining amount after purchases.
+Action: finish
+Action Input: GHS 175 left.
+
+Final answer: GHS 175 left.

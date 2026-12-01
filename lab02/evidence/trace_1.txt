@@ -2,19 +2,18 @@ Question: I have GHS 1,200. I want 4 bags of rice at GHS 185 each and 3 gallons 
 Model: groq/openai/gpt-oss-120b
 
 === Step 1 ===
-Thought: I need to calculate total cost and subtract from GHS 1,200.
+Thought: I need to compute total cost then subtract from GHS 1,200.
 Action: calculator
 Action Input: 1200 - (4*185 + 3*95)
 Observation: 175
 === Step 2 ===
-Thought: I have the remaining amount after purchases.
+Thought: I have the remaining amount.
 Action: finish
-Action Output: ****??**?**... 
-
-The output format is incorrect? Need to produce exactly three lines: Thought, Action, Action Input. For finish, Action Input should be final answer. So:
-
-Thought: I have the remaining amount after purchases.
+Action Output: 175 GHS remaining.
+Observation: Your reply was not in the required format. Reply with three lines: Thought: ..., Action: calculator | wiki_lookup | finish, Action Input: ...
+=== Step 3 ===
+Thought: I have the computed remaining amount of 175 GHS.
 Action: finish
-Action Input: GHS 175 left.
+Action Input: 175 GHS remaining.
 
-Final answer: GHS 175 left.
+Final answer: 175 GHS remaining.

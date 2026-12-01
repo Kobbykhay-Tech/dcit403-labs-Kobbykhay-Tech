@@ -56,8 +56,9 @@ def keep_first_step(reply):
 
 
 def read_action(reply):
+    first = re.search(r"^Action:", reply, re.M)
     match = STEP_PATTERN.search(reply)
-    if not match:
+    if not match or (first and match.start() != first.start()):
         return None, None
     return match.group(1).strip(), match.group(2).strip()
 
