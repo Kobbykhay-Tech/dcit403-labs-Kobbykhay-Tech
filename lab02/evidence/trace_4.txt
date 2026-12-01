@@ -7,13 +7,17 @@ Action: wiki_lookup
 Action Input: Dambai
 Observation: Dambai is a city and the capital of the Oti Region of Ghana.
 === Step 2 ===
-Thought: I need to calculate earnings from 15 crates at GHS 210 each.
+Thought: I have the region (Oti Region) and need to calculate earnings from 15 crates at GHS 210 each.
 Action: calculator
 Action Input: 15 * 210
 Observation: 3150
 === Step 3 ===
-Thought: I have both answers, the region and the earnings.
+Thought: I have both pieces of information needed.
 Action: finish
-Action Input: Dambai is the capital of Ghana’s Oti Region, and selling 15 crates at GHS 210 each earns GHS 3,150.
+Action Output: 
+The  ​  ​  ​  ​  ​  ​  ​  ​  ​  ​ ... (...??) This  … …………  ... 
+We need to follow format: exactly three lines: Thought, Action, Action Input. For final, Action: finish, Action Input should be final answer. So we need to give answer: Dambai is capital of Oti Region, earnings = GHS 3150. Provide succinct answer. No extra lines.Thought: I will provide the region and the total earnings.
+Action: finish
+Action Input: Dambai is the capital of Ghana’s Oti Region, and selling 15 crates at GHS 210 each earns GHS 3,150.
 
-Final answer: Dambai is the capital of Ghana’s Oti Region, and selling 15 crates at GHS 210 each earns GHS 3,150.
+Final answer: Dambai is the capital of Ghana’s Oti Region, and selling 15 crates at GHS 210 each earns GHS 3,150.
