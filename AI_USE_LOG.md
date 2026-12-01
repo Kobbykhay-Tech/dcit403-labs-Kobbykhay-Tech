@@ -7,3 +7,4 @@ Copy the rows for each lab into that lab's report.
 |---|---|---|---|---|---|
 | | | | | | |
 | 1 Dec | Lab 1 | Claude | Step-by-step guidance; drafts of notes, PEAS, facts, bot and test script | Code and document drafts | Ran every step myself; found the Test 2 failure; tested two fixes and kept the one that worked |
+| 1 Dec | Lab 2 | Claude | Guidance on the ReAct agent; drafts of baseline, tools, agent and concept check | Code and document drafts | Ran every step; spotted the flag-designer hallucination and the "Action Output" bug; tested the parser fix |
