@@ -1,0 +1,14 @@
+Question: Greet me in Ga, please.
+Model: groq/openai/gpt-oss-120b
+
+=== Step 1 ===
+Thought: I need to find a common greeting in the Ga language.
+Action: wiki_lookup
+Action Input: Hello in Ga language
+Observation: No Wikipedia page found for 'Hello in Ga language'.
+=== Step 2 ===
+Thought: I can provide a simple Ga greeting without needing external lookup.
+Action: finish
+Action Input: Ojekoo! (Hello in Ga)
+
+Final answer: Ojekoo! (Hello in Ga)

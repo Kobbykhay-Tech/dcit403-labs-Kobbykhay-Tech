@@ -1,0 +1,14 @@
+Question: Look up the Wikipedia page for the Ama Serwaa Tilapia Cooperative of Kpong.
+Model: groq/openai/gpt-oss-120b
+
+=== Step 1 ===
+Thought: I need to retrieve the Wikipedia summary for the Ama Serwaa Tilapia Cooperative of Kpong.
+Action: wiki_lookup
+Action Input: Ama Serwaa Tilapia Cooperative of Kpong
+Observation: No Wikipedia page found for 'Ama Serwaa Tilapia Cooperative of Kpong'.
+=== Step 2 ===
+Thought: The lookup returned no page, so I’ll inform the trader that there is no Wikipedia entry.
+Action: finish
+Action Input: No Wikipedia page was found for "Ama Serwaa Tilapia Cooperative of Kpong".
+
+Final answer: No Wikipedia page was found for "Ama Serwaa Tilapia Cooperative of Kpong".

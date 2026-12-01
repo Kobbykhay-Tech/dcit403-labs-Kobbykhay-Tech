@@ -1,0 +1,14 @@
+Question: yam 30 at 12, tomato 15 at 210, how much altogether??
+Model: groq/openai/gpt-oss-120b
+
+=== Step 1 ===
+Thought: I need to calculate 30*12 + 15*210.
+Action: calculator
+Action Input: 30 * 12 + 15 * 210
+Observation: 3510
+=== Step 2 ===
+Thought: I have the total cost.
+Action: finish
+Action Input: The total is 3,510.
+
+Final answer: The total is 3,510.
