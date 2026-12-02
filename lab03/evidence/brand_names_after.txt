@@ -1,0 +1,18 @@
+Tools found on the server: ['check_stock', 'search_items', 'list_expiring', 'record_sale']
+
+Question: Do we have Panadol?
+   calls check_stock({'item': 'paracetamol', 'strength': ''})
+Answer: Yes, we have paracetamol (Panadol) in stock:
+
+- 500 mg tablets (pack of 24) – 146 packs available  
+- 120 mg/5 ml syrup (100 ml) – 30 packs available  
+
+Question: Is Coartem in stock?
+   calls check_stock({'item': 'artemether-lumefantrine'})
+Answer: Yes, we have artemether‑lumefantrine in stock:
+
+- 20/120 mg tablets (pack of 24) – 45 packs available  
+- 80/480 mg tablets (pack of 6) – 8 packs available
+
+Question: How much is Zyrtec?
+Answer: I’m sorry, but I don’t have pricing information for that medication.

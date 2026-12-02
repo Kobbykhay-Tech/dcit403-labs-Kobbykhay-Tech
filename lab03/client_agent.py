@@ -16,8 +16,10 @@ CALL_LOG = os.path.join(FOLDER, "evidence", "tool_calls.jsonl")
 SERVER = StdioServerParameters(command=sys.executable, args=[os.path.join(FOLDER, "server.py")])
 STEP_LIMIT = 6
 
-ROLE = ("You are the stock assistant for a community pharmacy. Answer using the tools, "
-        "and only from what they return. Never invent quantities, prices or dates. Be brief.")
+ROLE = ("You are the stock assistant for a community pharmacy. For every question about a "
+        "medicine's stock, price or expiry, call a tool first; never answer from memory and never "
+        "say you lack information without checking. Answer only from what the tools return. "
+        "Never invent quantities, prices or dates. Be brief.")
 
 
 def as_text(result):
