@@ -1,0 +1,5 @@
+Tools found on the server: ['check_stock', 'search_items', 'list_expiring', 'record_sale']
+
+Question: How much is Zyrtec?
+   calls check_stock({'item': 'cetirizine'})
+Answer: Cetirizine 10 mg tablets (pack of 10) are priced at GHS 7.50 per pack.
