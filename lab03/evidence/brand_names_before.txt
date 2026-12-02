@@ -1,0 +1,13 @@
+Tools found on the server: ['check_stock', 'search_items', 'list_expiring', 'record_sale']
+
+Question: Do we have Panadol?
+   calls check_stock({'item': 'Panadol'})
+Answer: We don’t have any Panadol in stock.
+
+Question: Is Coartem in stock?
+   calls check_stock({'item': 'Coartem'})
+Answer: Coartem is not currently in stock.
+
+Question: How much is Zyrtec?
+   calls check_stock({'item': 'Zyrtec'})
+Answer: Zyrtec isn’t currently in our inventory.

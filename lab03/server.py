@@ -15,7 +15,11 @@ def read_stock():
 @server.tool()
 def check_stock(item: str, strength: str = "") -> list[dict]:
     """Return the stock rows for a medicine whose name contains `item`.
-    Give `strength` (for example "500mg") to narrow the result."""
+    The stock list uses generic names only. If the user gives a brand name, pass the
+    generic name instead: Panadol -> paracetamol, Coartem -> artemether-lumefantrine,
+    Zyrtec -> cetirizine, Augmentin or Amoxil -> amoxicillin, ORS -> oral rehydration salts.
+    Give `strength` (for example "500mg") to narrow the result. If nothing is found,
+    try search_items with part of the generic name before saying it is out of stock."""
     rows = [r for r in read_stock() if item.lower() in r["item"].lower()]
     if strength:
         rows = [r for r in rows if strength.lower() in r["strength"].lower()]
@@ -25,7 +29,8 @@ def check_stock(item: str, strength: str = "") -> list[dict]:
 @server.tool()
 def search_items(keyword: str) -> list[dict]:
     """Find stock rows where the keyword appears in the item name, strength or form,
-    for example "syrup" or "tablets"."""
+    for example "syrup", "tablets" or "lumefantrine". Search with words from the generic
+    name, never a brand name."""
     k = keyword.lower()
     return [r for r in read_stock() if any(k in r[col].lower() for col in ("item", "strength", "form"))]
 
@@ -41,6 +46,7 @@ def list_expiring(days: int) -> list[dict]:
         if left <= days:
             found.append({**r, "days_left": left})
     return sorted(found, key=lambda r: r["days_left"])
+
 
 def write_stock(rows):
     with open(STOCK_FILE, "w", newline="") as f:
@@ -79,5 +85,7 @@ def record_sale(item: str, strength: str, qty: int) -> dict:
     return {"ok": True, "message": f"Recorded: {qty} x {row['item']} {row['strength']} = GHS {cost:.2f}. "
                                    f"{row['quantity']} packs left.",
             "stock_left": int(row["quantity"]), "total_ghs": round(cost, 2)}
+
+
 if __name__ == "__main__":
     server.run()
